@@ -5,8 +5,8 @@
 ### results from the lighthouse:
 
 |Device >>|Mobile|Desktop|
-|---|---|---|
-|Performance|99 % | 100 % |
+|---|:---:|:---:|
+|Performance| 99 % | 100 % |
 |First Contentful Paint|1.8s|0.5s|
 |Speed Index | 1.8s | 0.5s|
 |Largest Contentful Paint|1.8s|0.5s|
@@ -20,12 +20,12 @@
 > * the result is great and the 1 % left is because some Resources are blocking the first paint of the page. 
 > * `solution:` use an inline style for the main element in the page like for the Todo `h1` title.
 
-## Performance of our [Competitor todo-app](http://todolistme.net/).
+## Performance of [Competitor todo-app](http://todolistme.net/).
 ### results from the lighthouse:
 
 |Device >>|Mobile|Desktop|
-|---|---|---|
-|Performance|27 % | 72 % |
+|---|:---:|:---:|
+|Performance| 27 % | 72 % |
 |First Contentful Paint|`1.5s`|0.6s|
 |Speed Index | `6.6` | 1.6s|
 |Largest Contentful Paint|10.6s|2.0s|
