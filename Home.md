@@ -1,9 +1,7 @@
-Welcome to the todo-app-oc-project wiki!
+# Analyzing the Performance of Todo-App and a [Competitor todo-app](http://todolistme.net/) 
+### using chrome built-in tool `lighthouse` to analyze the performance and the best practice of our Todo-App and a [Competitor todo-app](http://todolistme.net/) 
 
-using chrome built-in tool `lighthouse` to analyze the performance and the best practice of our Todo-App and a [Competitor todo-app](http://todolistme.net/) 
-# 1. Performance.
-
-## Perfromance of our Todo-App.
+## Performance of our Todo-App.
 ### results from the lighthouse:
 
 |Device >>|Mobile|Desktop|
@@ -18,6 +16,7 @@ using chrome built-in tool `lighthouse` to analyze the performance and the best 
 |Passed audits| 26 | 31 |
 
 the result is great and the 1 % left is because some Resources are blocking the first paint of the page.
+
 `solution:` use an inline style for the main element in the page like for the Todo `h1` title.
 
 ## Performance of our [Competitor todo-app](http://todolistme.net/).
@@ -33,6 +32,8 @@ the result is great and the 1 % left is because some Resources are blocking the 
 |Total Blocking Time|3.840ms|290ms|
 |Cumulative Layout Shift|0.68|0.269|
 |Passed audits| 17 | 19 |
+
 there are extreme issues with the performance due to image formats as they are in JPEG.
+
 `solution`: use Image formats like JPEG 2000, JPEG XR.
 
