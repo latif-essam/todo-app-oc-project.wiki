@@ -1,11 +1,12 @@
 # Analyzing best Practices results for the two Apps.
 ## Todo-App
 
-|Device >> | Mobile | Deesktop |
+|Device >> | Mobile | Desktop |
 |-- |-- |-- |
 |Best Practices|93|93|
 |Passed audits|15| 15|
 |Not applicable|1| 1|
+|ScreenShots|![Todo-App Best Practices Mobile](https://github.com/latif-essam/todo-app-oc-project/blob/main/lighthouse/bestPracticeCompetitiorMobile.png)|![Todo-App Performance Desktop](https://github.com/latif-essam/todo-app-oc-project/blob/main/lighthouse/bestPracticeCompetitiorDesktop.png)|
 
 ## Issues
 > * fonts with `font-display: optional` are preloaded
@@ -13,11 +14,12 @@
 
 ## [Competitor todo-app](http://todolistme.net/)
 
-|Device >> | Mobile | Deesktop |
+|Device >> | Mobile | Desktop |
 |-- |-- |-- |
 |Best Practices| 64% | 71% |
 |Passed audits|11| 12|
 |Not applicable|1| 1|
+|ScreenShots|![Competitor Best Practices Mobile](https://github.com/latif-essam/todo-app-oc-project/blob/main/lighthouse/bestPracticeCompetitiorMobile.png)|![Competitor Performance Desktop](https://github.com/latif-essam/todo-app-oc-project/blob/main/lighthouse/bestPracticeCompetitiorDesktop.png)|
 
 
 ## Issues
