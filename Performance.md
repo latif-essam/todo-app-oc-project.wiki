@@ -14,6 +14,10 @@
 |Total Blocking Time|10ms|0ms|
 |Cumulative Layout Shift|0.002|0.033|
 |Passed audits| 26 | 31 |
+|ScreenShots|![Todo-App Performance Mobile](https://github.com/latif-essam/todo-app-oc-project/blob/main/lighthouse/todoAppPerformanceMobile.png)|![Todo-App Performance Desktop](https://github.com/latif-essam/todo-app-oc-project/blob/main/lighthouse/todoAppPerformanceDesktop.png)|
+
+
+
 
 the result is great and the 1 % left is because some Resources are blocking the first paint of the page.
 
@@ -32,6 +36,7 @@ the result is great and the 1 % left is because some Resources are blocking the 
 |Total Blocking Time|3.840ms|290ms|
 |Cumulative Layout Shift|0.68|0.269|
 |Passed audits| 17 | 19 |
+|ScreenShots|![Competitor Performance Mobile](https://github.com/latif-essam/todo-app-oc-project/blob/main/lighthouse/competitorPerformanceMobile.png)|![Competitor Performance Desktop](https://github.com/latif-essam/todo-app-oc-project/blob/main/lighthouse/competitorPerformanceDesktop.png)|
 
 there are extreme issues with the performance due to image formats as they are in JPEG.
 
