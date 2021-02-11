@@ -1,6 +1,6 @@
-There were 2 bugs and 1 enhancement in this Todo-App
+==There were 2 bugs and 1 enhancement this Todo-App==
 
-## Bugs:
+==Bugs==
 
 {| class="wikitable" 
 |-
@@ -17,18 +17,40 @@ There were 2 bugs and 1 enhancement in this Todo-App
 | contrroler.js
 | 98
 | app functionalities are not working 
-| there was a misspelling method of the Controller as `adddItem`
-| rename the method from `adddItem` to `addItem`
+| there was a misspelling method of the Controller as <code>adddItem</code>
+| rename the method from <code>adddItem</code> to <code>addItem</code>
 |-
 | rowspan="2" | 2
 | rowspan="2" | store.js
 | rowspan="2" | 115
 | rowspan="2" | there is a potential of conflict between creating duplicate IDs
-| rowspan="2" | some ids
-| first solution :\<br />loop for higher numbers like 10. when generetaing the Ids.
+| rowspan="2" | some ids may be the same.
+| First Solution: <br />loop for higher numbers like 10. when generating the Ids.
 |-
-| second solution:<br /> use another function to generate a new id depending on the current time and date, like this:
+| Second Solution: use another function to generate a new id depending on the current time and date, like this:<br/>
  const generateId = () =>
-      parseInt(Math.random().toString(10).substring(2)) + new Date().getTime(); `
+      parseInt(Math.random().toString(10).substring(2)) + new Date().getTime();
 |}
 
+==Enhancement==
+
+=== In the  Controller <code> removeItem</code> method there was a loop that log to the console the item's id that has been <ins>deleted </ins> ===
+
+{| class="wikitable" 
+|-
+! rowspan="2" | enhancment
+! colspan="2" | location
+! rowspan="2" | Expected behvior
+! rowspan="2" | Issue
+! rowspan="2" | Solution
+|-
+| file
+| line
+|-
+| 1
+| contrroler.js
+| 170
+| there is a <code>for loop</code> that logs the id of every item that has been deleted.
+| this code is affecting the performance of the app and it's useless in the production mode.
+| remove the code from the file
+|-|}
