@@ -1,6 +1,7 @@
+__NOTOC__ 
 ==There were 2 bugs and 1 enhancement this Todo-App==
 
-==Bugs==
+=Bugs=
 
 {| class="wikitable" 
 |-
@@ -32,7 +33,7 @@
       parseInt(Math.random().toString(10).substring(2)) + new Date().getTime();
 |}
 
-==Enhancement==
+=Enhancement=
 
 === In the  Controller <code> removeItem</code> method there was a loop that log to the console the item's id that has been <ins>deleted </ins> ===
 
