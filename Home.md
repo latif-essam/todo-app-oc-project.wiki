@@ -20,3 +20,10 @@ feel free to fork this [repo](https://github.com/latif-essam/todo-app-oc-project
 ![Todo-App Desktop](https://github.com/latif-essam/todo-app-oc-project/blob/main/lighthouse/desktop.png)
 ## Mobile
 ![Todo-App Mobile](https://github.com/latif-essam/todo-app-oc-project/blob/main/lighthouse/mobile.png)
+
+## Testing
+we used [Jasmine](https://jasmine.github.io/) for testing.
+you can reach the Tests page by opening the `SpecRunner.html` file which is located in the `/test/` directory.
+ 
+
+Enjoy the app 🎉😊😎
