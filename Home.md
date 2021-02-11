@@ -16,14 +16,23 @@ feel free to fork this [repo](https://github.com/latif-essam/todo-app-oc-project
 ## Screenshots from the App.
 ### Responsive Design between Mobile and Desktop with Zero-lag Performance
 
-## Desktop
-![Todo-App Desktop](https://github.com/latif-essam/todo-app-oc-project/blob/main/lighthouse/desktop.png)
-## Mobile
-![Todo-App Mobile](https://github.com/latif-essam/todo-app-oc-project/blob/main/lighthouse/mobile.png)
+| Desktop | Mobile |
+|--- |---|
+|![Todo-App Desktop](https://github.com/latif-essam/todo-app-oc-project/blob/main/lighthouse/desktop.png)|![Todo-App Mobile](https://github.com/latif-essam/todo-app-oc-project/blob/main/lighthouse/mobile.png)|
 
 ## Testing
 we used [Jasmine](https://jasmine.github.io/) for testing.
 you can reach the Tests page by opening the `SpecRunner.html` file which is located in the `/test/` directory.
- 
 
-Enjoy the app 🎉😊😎
+![Jasmine Testing](https://github.com/latif-essam/todo-app-oc-project/blob/main/lighthouse/testing.png) 
+
+or you can add more tests by editing the `/test/ControllerSpec.js` file.
+
+## SEO
+the app has a big score SEO across Multiple Devices like Desktop and Mobile.
+
+|Desktop| Mobile |
+| -- | -- |
+|![SEO Test for Desktop](https://github.com/latif-essam/todo-app-oc-project/blob/main/lighthouse/seoDesktopTodo-App.png) | ![SEO Test for Mobile](https://github.com/latif-essam/todo-app-oc-project/blob/main/lighthouse/seoMobileTodo-App.png) |
+
+**Enjoy the app**🎉😊😎
