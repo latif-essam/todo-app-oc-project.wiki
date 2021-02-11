@@ -23,7 +23,8 @@ feel free to fork this [repo](https://github.com/latif-essam/todo-app-oc-project
 ## Testing
 we used [Jasmine](https://jasmine.github.io/) for testing.
 
-![Jasmine Testing](https://github.com/latif-essam/todo-app-oc-project/blob/main/lighthouse/testing.png) 
+![Jasmine Testing](https://github.com/latif-essam/todo-app-oc-project/blob/main/lighthouse/testing.png)
+
 for more info about testing the app, reach the [Installation](https://github.com/latif-essam/todo-app-oc-project/wiki/Installation).
 ## SEO
 the app has a big score SEO across Multiple Devices like Desktop and Mobile.
