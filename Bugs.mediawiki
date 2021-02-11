@@ -1,0 +1,34 @@
+There were 2 bugs and 1 enhancement in this Todo-App
+
+## Bugs:
+
+{| class="wikitable" 
+|-
+! rowspan="2" | bug
+! colspan="2" | location
+! rowspan="2" | Expected behvior
+! rowspan="2" | Issue
+! rowspan="2" | Solution
+|-
+| file
+| line
+|-
+| 1
+| contrroler.js
+| 98
+| app functionalities are not working 
+| there was a misspelling method of the Controller as `adddItem`
+| rename the method from `adddItem` to `addItem`
+|-
+| rowspan="2" | 2
+| rowspan="2" | store.js
+| rowspan="2" | 115
+| rowspan="2" | there is a potential of conflict between creating duplicate IDs
+| rowspan="2" | some ids
+| first solution :\<br />loop for higher numbers like 10. when generetaing the Ids.
+|-
+| second solution:<br /> use another function to generate a new id depending on the current time and date, like this:
+ const generateId = () =>
+      parseInt(Math.random().toString(10).substring(2)) + new Date().getTime(); `
+|}
+
