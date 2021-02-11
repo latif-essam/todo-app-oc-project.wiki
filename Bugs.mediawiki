@@ -1,5 +1,5 @@
 __NOTOC__ 
-==There were 2 bugs and 1 enhancement this Todo-App==
+==There were 2 bugs to fix and 1 enhancement to add to this Application==
 
 =Bugs=
 
