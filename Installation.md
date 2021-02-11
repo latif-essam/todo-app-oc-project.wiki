@@ -1,6 +1,6 @@
-# You have 2 options to get the App: 
-## 1. Download the App from [here](https://github.com/latif-essam/todo-app-oc-project/archive/main.zip), and UnZip it, so you can edit or run the app in your browser.
-## 2. Clone the repo by following the next steps:
+## You have 2 options to get the App: 
+### 1. Download the App from [here](https://github.com/latif-essam/todo-app-oc-project/archive/main.zip), and UnZip it, so you can edit or run the app in your browser.
+### 2. Clone the repo by following the next steps:
 **Note:**
 **before cloning this project you need to make sure you have installed [Node.js](https://nodejs.org/en/) and [Git](https://git-scm.com/downloads)**
 you can check if they are installed by running the following command in your terminal.
