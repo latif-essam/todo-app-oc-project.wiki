@@ -7,12 +7,13 @@ The Application is working simultaneously great in Desktops and Mobile Devices.
 feel free to fork this [repo](https://github.com/latif-essam/todo-app-oc-project.git) or clone it, to get started follow the [Installation](https://github.com/latif-essam/todo-app-oc-project/installation) steps.
 
 ## table of contents:
-
 * [Home](https://github.com/latif-essam/todo-app-oc-project/wiki)
-* [Installation](https://github.com/latif-essam/todo-app-oc-project/installation)
+* [Installation](https://github.com/latif-essam/todo-app-oc-project/wiki/Installation)
+* [Usage](https://github.com/latif-essam/todo-app-oc-project/wiki/usage)
 * [App Structure](https://github.com/latif-essam/todo-app-oc-project/wiki/structure)
 * [Performance](https://github.com/latif-essam/todo-app-oc-project/wiki/Performance)
-
+* [Bugs and Fixs](https://github.com/latif-essam/todo-app-oc-project/wiki/bugs)
+ 
 ## Screenshots from the App.
 ### Responsive Design between Mobile and Desktop with Zero-lag Performance
 
