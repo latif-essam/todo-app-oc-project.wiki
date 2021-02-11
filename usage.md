@@ -7,4 +7,4 @@
 * ### Clear the completed Todos.
 * ### and see the number of Active Todos.
 
-**Enjoy the App :blush: :relaxed: **
+**Enjoy the App :blush: :relaxed:**
