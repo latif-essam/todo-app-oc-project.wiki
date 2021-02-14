@@ -18,7 +18,7 @@
 
 ## Issues and Solutions:
 > * the result is great and the 1 % left is because some Resources are blocking the first paint of the page. 
-> * `solution:` use an inline style for the main element in the page like for the Todo `h1` title.
+> * `solution:` use an inline style for the main element in the page like for the Todo `h1` title, but this is not the best-practice to use, so we can ignore that.
 
 ## Performance of [Competitor todo-app](http://todolistme.net/).
 ### results from the lighthouse:
