@@ -12,7 +12,7 @@ you can check if they are installed by running the following command in your ter
 2. `cd todo-app-oc-project`.
 3. install the dependencies by `npm install` or `npm i` as a shorthand cut.
 4. if you have [VS code](https://code.visualstudio.com/) type `code .` to open the project in [VS code](https://code.visualstudio.com/) or use your preferred IDE.
-5. open the index.html file in the browser or run the live-server extension.
+5. open the `index.html` file in the browser or run the live-server extension.
 
 ## Testing
 you can reach the Tests page by opening the `SpecRunner.html` file which is located in the `/test/` directory.
