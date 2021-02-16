@@ -31,7 +31,7 @@ for more info about how to test the app, head over to the [Installation](https:/
 the app has a big score SEO across Multiple Devices like Desktop and Mobile.
 
 |Device|Desktop| Mobile |
-| -- | -- | -- |
+| --- | --- | --- |
 |Todo-App|![SEO Test for Desktop](https://github.com/latif-essam/todo-app-oc-project/blob/main/lighthouse/seoDesktopTodo-App.png) | ![SEO Test for Mobile](https://github.com/latif-essam/todo-app-oc-project/blob/main/lighthouse/seoMobileTodo-App.png) |
 | [Competitor Todo-App](http://todolistme.net/) | ![SEO Test for Desktop Competitor App](https://github.com/latif-essam/todo-app-oc-project/blob/main/lighthouse/seoDesktopCompetitorTodo-App.png) | ![SEO Test for Mobile Competitor App](https://github.com/latif-essam/todo-app-oc-project/blob/main/lighthouse/seoMobileCompetitorTodo-App.png) |
 
